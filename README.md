@@ -32,6 +32,22 @@ end
 pod install 或者 pod update
 ```
 
+### 使用 Swift Package Manager
+
+在 Xcode 里添加 `https://github.com/ubixai/UBiXAdSDK.git`，版本从 `2.12.2` 起。
+
+```swift
+.package(url: "https://github.com/ubixai/UBiXAdSDK.git", from: "2.12.2")
+```
+
+添加 product `UBiXMerakSDK` 后这样导入：
+
+```objc
+@import UbiXAdSDK;
+```
+
+宿主 target 的 Other Linker Flags 增加 `$(inherited) -ObjC`。
+
 ### License
 MIT License
 
