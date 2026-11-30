@@ -40,7 +40,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/ubixai/UBiXDaq.git",
-            from: "2.8.1"
+            exact: "2.8.1"
         ),
     ],
     targets: [
