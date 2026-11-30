@@ -34,10 +34,12 @@ pod install 或者 pod update
 
 ### 使用 Swift Package Manager
 
-在 Xcode 里添加 `https://github.com/ubixai/UBiXAdSDK.git`，版本锁定 `2.12.2`。
+CocoaPods 版本是 `2.12.2.11`。Swift Package Manager 使用 `2.12.2-11`。
+
+在 Xcode 里添加 `https://github.com/ubixai/UBiXAdSDK.git`，版本锁定 `2.12.2-11`。
 
 ```swift
-.package(url: "https://github.com/ubixai/UBiXAdSDK.git", exact: "2.12.2")
+.package(url: "https://github.com/ubixai/UBiXAdSDK.git", exact: "2.12.2-11")
 ```
 
 添加 product `UBiXMerakSDK` 后这样导入：
